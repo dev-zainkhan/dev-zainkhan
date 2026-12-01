@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Zain%20Ul%20Abideen&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20%26%20Cloud%20Engineering&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Zain%20Ul%20Abideen&fontSize=42&fontColor=ffffff" width="100%"/>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=560&lines=From+dataset+to+deployment;AWS+%7C+Azure+%7C+Alibaba+Cloud;CI%2FCD+with+GitHub+Actions;YOLOv8+%2B+RAG+%2B+Full-stack+apps;Open+to+junior+Cloud+%26+DevOps+roles" alt="Typing SVG" />
@@ -56,16 +56,16 @@ I'm an AI and cloud engineering student in Islamabad, in the final year of a BS 
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=dev-zainkhan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-zainkhan&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dev-zainkhan&theme=tokyonight" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=dev-zainkhan&theme=tokyonight" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dev-zainkhan&theme=tokyonight" width="49%" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=dev-zainkhan&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dev-zainkhan&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 </p>
 
 ## 📜 Certifications
